@@ -1,0 +1,21 @@
+# Copie o bloco `scoreboard:` para o config.yml do TAB (não substitua o config.yml inteiro).
+# Placeholders: PlaceholderAPI + expansões Player, Vault e Statistic.
+# CoinsEngine: IDs das moedas definidos como `gemas` e `fragmentos`.
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard-1.20.3:
+      title: "&b&lSTEELMC"
+      lines:
+      - "&f%player_name% &7(%player_level%)"
+      - "&6Dinheiro: &f%vault_eco_balance_formatted%"
+      - "&dGemas: &f%coinsengine_balance_formatted_gemas%"
+      - "&7Fragmentos: &f%coinsengine_balance_formatted_fragmentos%"
+      - "&cKills: &f%statistic_player_kills%"
+      - "&cMortes: &f%statistic_deaths%"
+      - "&r"
+      - "&bsteelmc.net"
