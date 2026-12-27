@@ -1,5 +1,0 @@
-# Adicione esta chave ao commands.yml da raiz do servidor.
-# Faz /leilao encaminhar para /ah mantendo os argumentos.
-aliases:
-  leilao:
-  - ah $1-
